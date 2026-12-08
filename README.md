@@ -27,7 +27,7 @@ curl -L https://fly.io/install.sh | sh -s pre        # latest pre-release
 curl -L https://fly.io/install.sh | sh -s <version>  # specific version
 
 # Homebrew
-brew install flyctl
+brew install flyctlcurl -L https://fly.io/install.sh | sh
 
 # Windows (PowerShell)
 iwr https://fly.io/install.ps1 -useb | iex
